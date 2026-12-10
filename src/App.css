@@ -1,0 +1,566 @@
+/* 1. Layout and branding */
+.app-shell {
+  min-height: 100svh;
+  background:
+    radial-gradient(ellipse 70% 32% at 50% 0%, #ebe9ff 0%, transparent 85%),
+    #f5f7fc;
+}
+
+.workspace {
+  padding-bottom: 24px;
+}
+
+.site-header {
+  min-height: 96px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  letter-spacing: -0.9px;
+  font-weight: 800;
+  color: #20243b;
+}
+
+.brand-mark {
+  width: 39px;
+  height: 39px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 12px;
+  color: #fff;
+  background: #5146e5;
+  box-shadow: 0 8px 18px #5146e52b;
+}
+
+.brand-mark svg {
+  font-size: 24px;
+}
+
+.brand-accent {
+  color: #5146e5;
+}
+
+.header-tagline {
+  font-size: 12px;
+  color: #81869e;
+  font-weight: 600;
+}
+
+/* 2. Hero */
+.welcome {
+  text-align: center;
+  padding: 35px 20px 36px;
+}
+
+.eyebrow.MuiChip-root {
+  background: #eeebff;
+  color: #5146e5;
+  font-weight: 800;
+  font-size: 10px;
+  letter-spacing: 1.25px;
+  border-radius: 9px;
+  height: 29px;
+}
+
+.eyebrow .MuiChip-icon {
+  color: #5146e5;
+  font-size: 16px;
+}
+
+.hero-title.MuiTypography-root {
+  margin: 18px auto 12px;
+  font-size: clamp(32px, 5.5vw, 49px);
+  line-height: 1.2;
+  letter-spacing: -2.4px;
+  font-weight: 800;
+}
+
+.hero-title span {
+  color: #5146e5;
+}
+
+.hero-description.MuiTypography-root {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #747b95;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* 3. Dashboard */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 22px;
+}
+
+.stat-card {
+  background: #fff;
+  border: 1px solid #eef0f8;
+  border-radius: 18px;
+  box-shadow: 0 10px 26px #28315c08;
+  padding: 21px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #737991;
+}
+
+.stat-value {
+  color: #20243b;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.stat-value.success-text {
+  color: #0e9f83;
+}
+
+.stat-hint {
+  font-size: 11px;
+  color: #9a9eb0;
+}
+
+/* 4. Main panel */
+.main-panel {
+  min-width: 0;
+  background: #fff;
+  border-radius: 22px;
+  border: 1px solid #e9ebf4;
+  padding: 29px;
+  box-shadow: 0 16px 45px #28315c0b;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.section-heading.MuiTypography-root {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.section-subheading.MuiTypography-root {
+  color: #858ba2;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.count-pill {
+  border-radius: 999px;
+  background: #eaf8f4;
+  color: #0e9f83;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 9px 12px;
+  white-space: nowrap;
+}
+
+.progress-bar.MuiLinearProgress-root {
+  height: 7px;
+  border-radius: 20px;
+  background: #edf0fa;
+  margin-top: 22px;
+}
+
+.progress-bar .MuiLinearProgress-bar {
+  background: #0e9f83;
+  border-radius: 20px;
+}
+
+/* 5. Task form and filters */
+.add-form {
+  display: flex;
+  gap: 11px;
+  align-items: stretch;
+  margin: 27px 0;
+}
+
+.add-form .MuiOutlinedInput-root {
+  min-height: 48px;
+}
+
+.add-button.MuiButton-root {
+  min-width: 145px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 19px;
+}
+
+.filter-group.MuiToggleButtonGroup-root {
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.filter-group .MuiToggleButtonGroup-grouped {
+  border: 0;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #7c829b;
+  text-transform: none;
+  padding: 8px 11px;
+}
+
+.filter-group .MuiToggleButtonGroup-grouped.Mui-selected {
+  background: #eeebff;
+  color: #5146e5;
+}
+
+.filter-count {
+  font-size: 10px;
+  margin-left: 6px;
+  opacity: 0.7;
+}
+
+.search-input {
+  width: 215px;
+}
+
+.search-input .MuiOutlinedInput-root {
+  height: 39px;
+}
+
+.search-input input {
+  font-size: 12px;
+}
+
+/* 6. Task cards and actions */
+.todo-stack {
+  min-height: 190px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  background: #fff;
+  border: 1px solid #e9ebf4;
+  border-radius: 14px;
+  padding: 13px 14px;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.todo-item:hover {
+  border-color: #c9c6f9;
+  transform: translateY(-1px);
+}
+
+.todo-item.is-completed {
+  background: #fafbff;
+}
+
+.todo-checkbox.MuiCheckbox-root {
+  padding: 7px;
+  align-self: flex-start;
+}
+
+.todo-copy {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.todo-title.MuiTypography-root {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.todo-details.MuiTypography-root {
+  color: #8b90a4;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 3px;
+  white-space: pre-wrap;
+}
+
+.is-completed .todo-title {
+  text-decoration: line-through;
+  color: #969bae;
+}
+
+.todo-actions {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.todo-actions .MuiIconButton-root {
+  width: 35px;
+  height: 35px;
+}
+
+.edit-action {
+  color: #727caa;
+}
+
+.edit-action:hover {
+  background-color: #eeebff;
+  color: #5146e5;
+}
+
+.delete-action {
+  color: #bc7888;
+}
+
+.delete-action:hover {
+  background-color: #fff0f2;
+  color: #d94f64;
+}
+
+/* 7. Empty states, dialogs, footer */
+.empty-state {
+  text-align: center;
+  padding: 34px 12px;
+  border: 1px dashed #dfe2f0;
+  border-radius: 14px;
+}
+
+.empty-icon {
+  font-size: 34px;
+  color: #8c84ec;
+  margin-bottom: 8px;
+}
+
+.empty-title.MuiTypography-root {
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.empty-description.MuiTypography-root {
+  color: #8b90a4;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* DialogContent defaults can override plain padding-top declarations.
+   Match MUI's root class to give floating labels breathing room. */
+.MuiDialogTitle-root + .dialog-fields.MuiDialogContent-root {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 24px;
+}
+
+.footer {
+  text-align: center;
+  padding: 25px 0 8px;
+  font-size: 11px;
+  color: #a0a4b7;
+}
+
+/*  Save Status */
+.panel-status {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+}
+
+.save-status {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+  font-size: 11px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.save-status .MuiButton-root {
+  min-height: 32px;
+  padding: 4px 8px;
+}
+
+/* Successful save */
+.save-status[data-status="saved"] {
+  color: #0e9f83;
+}
+
+/* Save or load error */
+.save-status[data-status="error"],
+.save-status[data-status="load-error"] {
+  color: #d94f64;
+}
+
+/* 8. Responsive: mobile and tablet-sized layouts */
+@media (max-width: 650px) {
+  .site-header {
+    min-height: 74px;
+  }
+
+  .header-tagline {
+    display: none;
+  }
+
+  .welcome {
+    padding: 24px 6px 28px;
+  }
+
+  .hero-title.MuiTypography-root {
+    letter-spacing: -1.4px;
+  }
+
+  .dashboard {
+    gap: 9px;
+  }
+
+  .stat-card {
+    padding: 14px 12px;
+    border-radius: 13px;
+  }
+
+  .stat-value {
+    font-size: 27px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+  }
+
+  .stat-hint {
+    display: none;
+  }
+
+  .main-panel {
+    padding: 18px 13px;
+    border-radius: 17px;
+  }
+
+  .add-form {
+    flex-direction: column;
+  }
+
+  .add-button.MuiButton-root {
+    width: 100%;
+  }
+
+  .toolbar {
+    align-items: stretch;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .filter-group.MuiToggleButtonGroup-root {
+    width: 100%;
+    display: flex;
+  }
+
+  .filter-group .MuiToggleButtonGroup-grouped {
+    flex: 1;
+    padding-inline: 5px;
+  }
+
+  .panel-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .panel-status {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* 9. Responsive: touch targets and task typography */
+@media (max-width: 600px) {
+  .todo-item {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .todo-actions {
+    gap: 2px;
+  }
+
+  .todo-actions .MuiIconButton-root {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+  }
+
+  .todo-title.MuiTypography-root {
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  .todo-details.MuiTypography-root {
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+}
+
+/* 10. Responsive: compact task cards at 320px */
+@media (max-width: 359px) {
+  .todo-item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 10px;
+    row-gap: 8px;
+    align-items: start;
+  }
+
+  .todo-checkbox {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .todo-copy {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .todo-actions {
+    grid-column: 2;
+    grid-row: 2;
+    justify-content: flex-end;
+    width: 100%;
+  }
+}
+
+/* 11. Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

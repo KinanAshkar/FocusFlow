@@ -46,13 +46,13 @@ FocusFlow helps users organize daily tasks, track their progress, and manage the
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/KinanAshkar/FocusFlow.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd focusflow
+cd FocusFlow
 ```
 
 Install dependencies:
